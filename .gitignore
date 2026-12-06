@@ -28,3 +28,40 @@ node_modules/
 .vite/
 
 
+
+# --- Datenschutz / Secrets (Apotheken-Fork) ---
+# Umgebungs- und Konfigurationsdateien mit Zugangsdaten
+.env
+.env.*
+!.env.example
+pretix.cfg
+*.cfg.local
+.secret
+.secret_fallbacks
+# Schluessel und Zertifikate
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+id_rsa*
+id_ed25519*
+# Datenbank-Dumps und lokale DBs
+*.sql
+*.sql.gz
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+# Laufzeitdaten: Uploads/Medien, Logs, Exporte (koennen Personendaten enthalten)
+/data/
+src/data/
+/media/
+src/media/
+logs/
+*.log
+# Lokale Claude-Code-Einstellungen
+.claude/settings.local.json
